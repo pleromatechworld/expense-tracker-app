@@ -1,9 +1,11 @@
-# Expense Tracker for Android
+# Pleroma for Android
 
-[**Download the app**](https://github.com/pleromatechworld/expense-tracker-app/releases/latest/download/ExpenseTracker.apk)
+Everyday apps in one place: Money, Health and Store.
+
+[**Download the app**](https://github.com/pleromatechworld/pleroma-app/releases/latest/download/Pleroma.apk)
 
 1. Open the downloaded file and tap **Install**. If Android asks, allow your browser to install apps.
-2. Open Expense Tracker and sign in with Google.
-3. If you were invited to a tracker, sign in with the invited email and tap **Join**.
+2. Open Pleroma and sign in with Google.
+3. If someone invited you, sign in with the invited email and tap **Join**.
 
-New features appear in the app by themselves. On an iPhone or a computer, use [the web version](https://expense-tracker-1dce9.web.app).
+The app tells you when a new version is out. On an iPhone or a computer, use [the web version](https://pleroma.web.app).
